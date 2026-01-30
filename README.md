@@ -1,14 +1,4 @@
-# Car Booking Application - Single File Version (FIXED)
-
-This is a complete Qt-based car booking application in a single `.cpp` file with proper include statements.
-
-## Files Included
-
-1. **main.cpp** - Complete application source code
-2. **CarBookingApp.pro** - Qt project file
-
-## Quick Start
-
+# Car Booking Application
 ### Compilation Steps
 
 ```bash
@@ -59,12 +49,6 @@ CarBookingApp.exe     # Windows
 
 - **bookCarData.txt** - Stores bookings
   Format: `Name Age PickupPoint Destination Gender CarDetails`
-
-## Key Changes from Previous Version
-
-✅ Fixed include statements - Now uses `#include <QtWidgets>`
-✅ Changed MOC include to `#include "main.moc"`
-✅ Updated .pro file with proper Qt modules
 
 ## Troubleshooting
 
