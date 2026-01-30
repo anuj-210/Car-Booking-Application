@@ -1,0 +1,6 @@
+# Qt / C++ build files
+*.o
+*.moc
+.qmake.stash
+Makefile
+
